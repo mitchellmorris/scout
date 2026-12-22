@@ -11,3 +11,7 @@ README.md for the build path.
 <!-- M0: the rest of the Claude Code layer (.claude/rules, settings permissions,
 hooks, skills) is deliberately not set up yet. Placing each rule is the M0
 exercise. -->
+
+## Corpus
+
+- Never edit files in `corpus/`. They are fixtures.
